@@ -75,7 +75,9 @@ section + section { margin-top: 2.5rem; }
 .footer-links a { color: var(--muted); }
 .footer-links a:hover { color: var(--text); }
 .copyright a:hover { color: var(--text); }
-.copyright { color: var(--muted); font-size: 0.875rem; margin: 1rem 0 0; }
+.copyright { color: var(--muted); font-size: 0.875rem; margin: 1rem 0 0; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.copyright .secret-link { font-size: 0.75rem; opacity: 0.45; transition: opacity 0.2s; }
+.copyright .secret-link:hover, .copyright .secret-link:focus-visible { opacity: 1; }
 .theme-toggle { display: flex; gap: 2px; padding: 3px; background: var(--surface); border-radius: 8px; }
 .theme-toggle button {
   display: grid; place-items: center; width: 28px; height: 26px;

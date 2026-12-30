@@ -19,6 +19,9 @@
       </button>
     </div>
   </div>
-  <p class="copyright">&copy; {{ site.time | date: "%Y" }} <a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+  <p class="copyright">
+    <span>&copy; {{ site.time | date: "%Y" }} <a href="{{ '/' | relative_url }}">{{ site.title }}</a></span>
+    <a class="secret-link" href="{{ '/phd-defense/' | relative_url }}">phd defense</a>
+  </p>
 </footer>
 <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
